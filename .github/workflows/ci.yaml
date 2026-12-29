@@ -84,7 +84,7 @@ jobs:
 
       - name: Cache Docker layers
         id: setup-cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: /tmp/.buildx-cache
           key: ${{ runner.os }}-buildx-${{ steps.vars.outputs.sha_short }}
